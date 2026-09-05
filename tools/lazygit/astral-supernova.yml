@@ -4,12 +4,12 @@
 gui:
   theme:
     activeBorderColor:
-      - "#9d650c"
+      - "#97610c"
       - bold
     inactiveBorderColor:
       - "#e2d8ba"
     searchingActiveBorderColor:
-      - "#b65608"
+      - "#af5208"
       - bold
     optionsTextColor:
       - "#2f5fc7"
@@ -22,7 +22,7 @@ gui:
     cherryPickedCommitFgColor:
       - "#fdf9ec"
     unstagedChangesColor:
-      - "#d62e3f"
+      - "#cf293a"
     defaultFgColor:
       - "#292140"
   nerdFontsVersion: "3"

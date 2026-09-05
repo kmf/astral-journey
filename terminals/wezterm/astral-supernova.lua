@@ -5,9 +5,9 @@ return {
   foreground = "#292140",
   background = "#fdf9ec",
 
-  cursor_bg = "#b65608",
+  cursor_bg = "#af5208",
   cursor_fg = "#fdf9ec",
-  cursor_border = "#b65608",
+  cursor_border = "#af5208",
 
   selection_fg = "#1c1730",
   selection_bg = "#664466",
@@ -17,11 +17,11 @@ return {
 
   ansi = {
     "#292140",
-    "#d62e3f",
-    "#1d8156",
-    "#946900",
+    "#cf293a",
+    "#1c7b52",
+    "#8f6500",
     "#2f5fc7",
-    "#a34fa8",
+    "#9e4da3",
     "#006699",
     "#f6f0dc",
   },
@@ -30,7 +30,7 @@ return {
     "#5d5c78",
     "#c22f3e",
     "#187a4f",
-    "#9c6e00",
+    "#906500",
     "#2551ad",
     "#8f4494",
     "#005982",

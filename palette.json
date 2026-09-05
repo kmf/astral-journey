@@ -37,7 +37,7 @@
         "coral":  "#ff6e6e",
         "lilac":  "#cc99cc",
         "violet": "#b78ae0",
-        "plum":   "#664466",
+        "plum":   "#a172a1",
         "haze":   "#99ccff",
         "azure":  "#6a97ea",
         "teal":   "#38a8d0",
@@ -64,7 +64,7 @@
       "ui": {
         "cursor":       "#ff9933",
         "cursor_text":  "#0d0f1e",
-        "selection_bg": "#66446680",
+        "selection_bg": "#a172a180",
         "selection_fg": "#fdfbe4"
       }
     },
@@ -93,39 +93,39 @@
         "#fffef8"
       ],
       "accents": {
-        "yellow": "#946900",
-        "amber":  "#9d650c",
-        "orange": "#b65608",
-        "peach":  "#a65f33",
-        "coral":  "#d62e3f",
-        "lilac":  "#a34fa8",
+        "yellow": "#8f6500",
+        "amber":  "#97610c",
+        "orange": "#af5208",
+        "peach":  "#a05b31",
+        "coral":  "#cf293a",
+        "lilac":  "#9e4da3",
         "violet": "#7b4fc0",
         "plum":   "#664466",
-        "haze":   "#2f6fd0",
+        "haze":   "#2d6ac8",
         "azure":  "#2f5fc7",
         "teal":   "#006699",
-        "aurora": "#1d8156"
+        "aurora": "#1c7b52"
       },
       "ansi": {
         "black":          "#292140",
-        "red":            "#d62e3f",
-        "green":          "#1d8156",
-        "yellow":         "#946900",
+        "red":            "#cf293a",
+        "green":          "#1c7b52",
+        "yellow":         "#97610c",
         "blue":           "#2f5fc7",
-        "magenta":        "#a34fa8",
+        "magenta":        "#9e4da3",
         "cyan":           "#006699",
         "white":          "#f6f0dc",
         "bright_black":   "#5d5c78",
         "bright_red":     "#c22f3e",
         "bright_green":   "#187a4f",
-        "bright_yellow":  "#9c6e00",
+        "bright_yellow":  "#906500",
         "bright_blue":    "#2551ad",
         "bright_magenta": "#8f4494",
         "bright_cyan":    "#005982",
         "bright_white":   "#1c1730"
       },
       "ui": {
-        "cursor":       "#b65608",
+        "cursor":       "#af5208",
         "cursor_text":  "#fdf9ec",
         "selection_bg": "#66446630",
         "selection_fg": "#1c1730"

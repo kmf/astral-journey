@@ -5,7 +5,7 @@ background = 0d0f1e
 foreground = ebe8d2
 cursor-color = ff9933
 cursor-text = 0d0f1e
-selection-background = 664466
+selection-background = a172a1
 selection-foreground = fdfbe4
 
 palette = 0=#1c2038

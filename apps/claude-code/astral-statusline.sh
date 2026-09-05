@@ -18,12 +18,12 @@ VARIANT="${ASTRAL_VARIANT:-blackhole}"
 
 if [[ "$VARIANT" == "supernova" ]]; then
   FG_MUTED="107;106;138"   # #5d5c78
-  YELLOW="176;125;0"        # #946900
-  ORANGE="217;102;10"       # #b65608
-  RED="216;58;74"           # #d62e3f
+  YELLOW="176;125;0"        # #8f6500
+  ORANGE="217;102;10"       # #af5208
+  RED="216;58;74"           # #cf293a
   BLUE="47;95;199"          # #2f5fc7
   TEAL="0;102;153"          # #006699
-  GREEN="31;138;92"         # #1d8156
+  GREEN="31;138;92"         # #1c7b52
   VIOLET="123;79;192"       # #7b4fc0
 else
   FG_MUTED="118;123;166"    # #8b90bd

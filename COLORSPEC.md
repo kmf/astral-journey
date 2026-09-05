@@ -36,8 +36,9 @@ reads as a gradient from stellar warmth to interstellar cold:
 - **Full warm→cool accent spectrum** — the source palette gives yellows, oranges,
   a peach, two purples and three blues; `coral`, `aurora` and a few brights are
   derived to complete a usable 16-color ANSI set.
-- **WCAG-tuned light variant** — every `astral-supernova` accent is darkened until
-  it clears AA against the pale background.
+- **WCAG AA compliant, both variants** — every foreground, `fg_muted`, and accent
+  (including `plum`) clears 4.5:1 against both `bg` and `bg_soft` in both
+  `astral-blackhole` and `astral-supernova`.
 
 ---
 
@@ -68,7 +69,7 @@ Deep-space indigo base with warm starlight text and glowing accents.
 | `--astral-coral` | `#ff6e6e` | Errors, destructive actions, critical values *(derived)* |
 | `--astral-lilac` | `#cc99cc` | Special syntax, rare markers |
 | `--astral-violet` | `#b78ae0` | Types, XP / gamification markers *(derived)* |
-| `--astral-plum` | `#664466` | Deep nebula shadow — selection tint, deep fills |
+| `--astral-plum` | `#a172a1` | Deep nebula shadow — selection tint, deep fills |
 | `--astral-haze` | `#99ccff` | Cosmic haze — bright info, links |
 | `--astral-azure` | `#6a97ea` | Links, informational states, primary interactive |
 | `--astral-teal` | `#38a8d0` | Success indicators, shields, constants |
@@ -115,18 +116,18 @@ Warm near-white star field with deep cosmic-ink text and darkened accents.
 
 | Token | Hex | Role |
 |---|---|---|
-| `--astral-yellow` | `#946900` | Bright markers, highlights, streaks |
-| `--astral-amber` | `#9d650c` | Primary accent, warnings, active states |
-| `--astral-orange` | `#b65608` | Cursor, secondary emphasis, solar flare |
-| `--astral-peach` | `#a65f33` | Soft highlights, gentle emphasis |
-| `--astral-coral` | `#d62e3f` | Errors, destructive actions, critical values |
-| `--astral-lilac` | `#a34fa8` | Special syntax, rare markers |
+| `--astral-yellow` | `#8f6500` | Bright markers, highlights, streaks |
+| `--astral-amber` | `#97610c` | Primary accent, warnings, active states |
+| `--astral-orange` | `#af5208` | Cursor, secondary emphasis, solar flare |
+| `--astral-peach` | `#a05b31` | Soft highlights, gentle emphasis |
+| `--astral-coral` | `#cf293a` | Errors, destructive actions, critical values |
+| `--astral-lilac` | `#9e4da3` | Special syntax, rare markers |
 | `--astral-violet` | `#7b4fc0` | Types, XP / gamification markers |
 | `--astral-plum` | `#664466` | Deep nebula — selection tint, deep fills |
-| `--astral-haze` | `#2f6fd0` | Cosmic haze — bright info, links |
+| `--astral-haze` | `#2d6ac8` | Cosmic haze — bright info, links |
 | `--astral-azure` | `#2f5fc7` | Links, informational states, primary interactive |
 | `--astral-teal` | `#006699` | Success indicators, shields, constants |
-| `--astral-aurora` | `#1d8156` | Strings, success states, positive deltas |
+| `--astral-aurora` | `#1c7b52` | Strings, success states, positive deltas |
 
 ### Neutral ramp
 
@@ -174,31 +175,31 @@ Windows Terminal).
 | — | foreground | `#ebe8d2` |
 | — | background | `#0d0f1e` |
 | — | cursor | `#ff9933` |
-| — | selection bg | `#664466` |
+| — | selection bg | `#a172a1` |
 
 ### astral-supernova
 
 | ANSI | Name | Hex |
 |---|---|---|
 | 0 | black | `#292140` |
-| 1 | red | `#d62e3f` |
-| 2 | green | `#1d8156` |
-| 3 | yellow | `#946900` |
+| 1 | red | `#cf293a` |
+| 2 | green | `#1c7b52` |
+| 3 | yellow | `#97610c` |
 | 4 | blue | `#2f5fc7` |
-| 5 | magenta | `#a34fa8` |
+| 5 | magenta | `#9e4da3` |
 | 6 | cyan | `#006699` |
 | 7 | white | `#f6f0dc` |
 | 8 | bright black | `#5d5c78` |
 | 9 | bright red | `#c22f3e` |
 | 10 | bright green | `#187a4f` |
-| 11 | bright yellow | `#9c6e00` |
+| 11 | bright yellow | `#906500` |
 | 12 | bright blue | `#2551ad` |
 | 13 | bright magenta | `#8f4494` |
 | 14 | bright cyan | `#005982` |
 | 15 | bright white | `#1c1730` |
 | — | foreground | `#292140` |
 | — | background | `#fdf9ec` |
-| — | cursor | `#b65608` |
+| — | cursor | `#af5208` |
 | — | selection bg | `#66446630` |
 
 ---

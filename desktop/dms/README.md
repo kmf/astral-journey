@@ -11,14 +11,14 @@ Astral Journey theme for [Dank Material Shell](https://github.com/AvengeMedia/dm
 
 8 accent colors, each selectable per-flavor:
 
-- **Amber** (default) — `#ffcc66` / `#9d650c`
-- **Orange** — `#ff9933` / `#b65608`
-- **Coral** — `#ff6e6e` / `#d62e3f`
-- **Lilac** — `#cc99cc` / `#a34fa8`
+- **Amber** (default) — `#ffcc66` / `#97610c`
+- **Orange** — `#ff9933` / `#af5208`
+- **Coral** — `#ff6e6e` / `#cf293a`
+- **Lilac** — `#cc99cc` / `#9e4da3`
 - **Violet** — `#b78ae0` / `#7b4fc0`
 - **Azure** — `#6a97ea` / `#2f5fc7`
 - **Teal** — `#38a8d0` / `#006699`
-- **Aurora** — `#7ed4a3` / `#1d8156`
+- **Aurora** — `#7ed4a3` / `#1c7b52`
 
 This gives 2 flavors × 8 accents = 16 combinations, each with dark/light mode support.
 

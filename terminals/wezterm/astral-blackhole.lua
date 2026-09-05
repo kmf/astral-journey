@@ -10,7 +10,7 @@ return {
   cursor_border = "#ff9933",
 
   selection_fg = "#fdfbe4",
-  selection_bg = "#664466",
+  selection_bg = "#a172a1",
 
   scrollbar_thumb = "#1c2038",
   split = "#2a2f4d",

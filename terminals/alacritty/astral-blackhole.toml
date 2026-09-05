@@ -14,7 +14,7 @@ cursor = "#7ed4a3"
 text = "#0d0f1e"
 
 [colors.selection]
-background = "#664466"
+background = "#a172a1"
 text = "#fdfbe4"
 
 [colors.search.matches]

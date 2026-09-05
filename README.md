@@ -37,7 +37,7 @@ matching configs for every tool in your stack.
 | ![coral](https://singlecolorimage.com/get/ff6e6e/16x16) | coral | `#ff6e6e` |
 | ![lilac](https://singlecolorimage.com/get/cc99cc/16x16) | lilac | `#cc99cc` |
 | ![violet](https://singlecolorimage.com/get/b78ae0/16x16) | violet | `#b78ae0` |
-| ![plum](https://singlecolorimage.com/get/664466/16x16) | plum | `#664466` |
+| ![plum](https://singlecolorimage.com/get/a172a1/16x16) | plum | `#a172a1` |
 | ![haze](https://singlecolorimage.com/get/99ccff/16x16) | haze | `#99ccff` |
 | ![azure](https://singlecolorimage.com/get/6a97ea/16x16) | azure | `#6a97ea` |
 | ![teal](https://singlecolorimage.com/get/38a8d0/16x16) | teal | `#38a8d0` |
@@ -61,18 +61,18 @@ matching configs for every tool in your stack.
 
 | | Token | Hex |
 |---|---|---|
-| ![yellow](https://singlecolorimage.com/get/946900/16x16) | yellow | `#946900` |
-| ![amber](https://singlecolorimage.com/get/9d650c/16x16) | amber | `#9d650c` |
-| ![orange](https://singlecolorimage.com/get/b65608/16x16) | orange | `#b65608` |
-| ![peach](https://singlecolorimage.com/get/a65f33/16x16) | peach | `#a65f33` |
-| ![coral](https://singlecolorimage.com/get/d62e3f/16x16) | coral | `#d62e3f` |
-| ![lilac](https://singlecolorimage.com/get/a34fa8/16x16) | lilac | `#a34fa8` |
+| ![yellow](https://singlecolorimage.com/get/8f6500/16x16) | yellow | `#8f6500` |
+| ![amber](https://singlecolorimage.com/get/97610c/16x16) | amber | `#97610c` |
+| ![orange](https://singlecolorimage.com/get/af5208/16x16) | orange | `#af5208` |
+| ![peach](https://singlecolorimage.com/get/a05b31/16x16) | peach | `#a05b31` |
+| ![coral](https://singlecolorimage.com/get/cf293a/16x16) | coral | `#cf293a` |
+| ![lilac](https://singlecolorimage.com/get/9e4da3/16x16) | lilac | `#9e4da3` |
 | ![violet](https://singlecolorimage.com/get/7b4fc0/16x16) | violet | `#7b4fc0` |
 | ![plum](https://singlecolorimage.com/get/664466/16x16) | plum | `#664466` |
-| ![haze](https://singlecolorimage.com/get/2f6fd0/16x16) | haze | `#2f6fd0` |
+| ![haze](https://singlecolorimage.com/get/2d6ac8/16x16) | haze | `#2d6ac8` |
 | ![azure](https://singlecolorimage.com/get/2f5fc7/16x16) | azure | `#2f5fc7` |
 | ![teal](https://singlecolorimage.com/get/006699/16x16) | teal | `#006699` |
-| ![aurora](https://singlecolorimage.com/get/1d8156/16x16) | aurora | `#1d8156` |
+| ![aurora](https://singlecolorimage.com/get/1c7b52/16x16) | aurora | `#1c7b52` |
 
 ## Install
 
