@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>astral journey · AAA contrast audit</title>
+        <meta
+            name="description"
+            content="WCAG AAA contrast audit for the Astral Journey colorscheme — every foreground/accent tested against every surface, for both astral-blackhole and astral-supernova."
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --aj-bg: #0d0f1e;
+                --aj-bg-soft: #14172a;
+                --aj-bg-hi: #1c2038;
+                --aj-border: #2a2f4d;
+                --aj-fg: #ebe8d2;
+                --aj-fg-alt: #fdfbe4;
+                --aj-fg-muted: #8b90bd;
+
+                --pass-aaa: #7ed4a3;
+                --pass-aa: #ffcc66;
+                --fail: #ff6e6e;
+            }
+
+            * { box-sizing: border-box; }
+
+            html, body {
+                margin: 0;
+                padding: 0;
+                background: var(--aj-bg);
+                color: var(--aj-fg);
+                font-family: "JetBrains Mono", ui-monospace, monospace;
+            }
+
+            body {
+                padding: 2.5rem 1.5rem 5rem;
+                max-width: 1100px;
+                margin: 0 auto;
+            }
+
+            header {
+                margin-bottom: 2rem;
+            }
+
+            h1 {
+                margin: 0 0 0.35rem;
+                font-size: 1.5rem;
+                color: var(--aj-fg-alt);
+                letter-spacing: 0.01em;
+            }
+
+            .tagline {
+                margin: 0 0 1rem;
+                color: var(--aj-fg-muted);
+                font-size: 0.9rem;
+            }
+
+            .legend {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.5rem 1.25rem;
+                font-size: 0.8rem;
+                color: var(--aj-fg-muted);
+                border-top: 1px solid var(--aj-border);
+                border-bottom: 1px solid var(--aj-border);
+                padding: 0.75rem 0;
+            }
+
+            .legend b { color: var(--aj-fg); }
+
+            .dot {
+                display: inline-block;
+                width: 0.6rem;
+                height: 0.6rem;
+                border-radius: 50%;
+                margin-right: 0.35rem;
+                vertical-align: middle;
+            }
+
+            .summary {
+                display: flex;
+                gap: 1rem;
+                flex-wrap: wrap;
+                margin: 1.25rem 0 0;
+            }
+
+            .stat {
+                border: 1px solid var(--aj-border);
+                background: var(--aj-bg-soft);
+                border-radius: 8px;
+                padding: 0.75rem 1rem;
+                min-width: 140px;
+            }
+
+            .stat .n {
+                font-size: 1.4rem;
+                font-weight: 700;
+                color: var(--aj-fg-alt);
+            }
+
+            .stat .l {
+                font-size: 0.75rem;
+                color: var(--aj-fg-muted);
+                text-transform: uppercase;
+                letter-spacing: 0.06em;
+            }
+
+            section.variant {
+                margin-top: 3rem;
+                border: 1px solid var(--aj-border);
+                border-radius: 12px;
+                padding: 1.5rem 1.5rem 2rem;
+                background: var(--v-bg);
+                color: var(--v-fg);
+            }
+
+            section.variant h2 {
+                margin: 0 0 0.15rem;
+                font-size: 1.15rem;
+                color: var(--v-fg-alt);
+            }
+
+            section.variant .sub {
+                margin: 0 0 1.25rem;
+                font-size: 0.8rem;
+                color: var(--v-fg-muted);
+            }
+
+            .table-wrap {
+                overflow-x: auto;
+                border: 1px solid var(--v-border);
+                border-radius: 8px;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                font-size: 0.82rem;
+                min-width: 720px;
+            }
+
+            thead th {
+                text-align: left;
+                padding: 0.6rem 0.75rem;
+                background: var(--v-bg-hi);
+                color: var(--v-fg-muted);
+                font-weight: 500;
+                text-transform: uppercase;
+                letter-spacing: 0.04em;
+                font-size: 0.68rem;
+                border-bottom: 1px solid var(--v-border);
+                position: sticky;
+                top: 0;
+            }
+
+            tbody td {
+                padding: 0.55rem 0.75rem;
+                border-bottom: 1px solid var(--v-border);
+                vertical-align: middle;
+                white-space: nowrap;
+            }
+
+            tbody tr:last-child td { border-bottom: none; }
+
+            .swatch-cell {
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+            }
+
+            .swatch {
+                width: 1.1rem;
+                height: 1.1rem;
+                border-radius: 4px;
+                border: 1px solid rgba(128,128,128,0.35);
+                flex-shrink: 0;
+            }
+
+            .hex {
+                color: var(--v-fg-muted);
+                font-size: 0.75rem;
+            }
+
+            .sample {
+                border-radius: 6px;
+                padding: 0.3rem 0.6rem;
+                font-size: 0.78rem;
+                display: inline-block;
+            }
+
+            .ratio {
+                font-variant-numeric: tabular-nums;
+                font-weight: 700;
+            }
+
+            .badge {
+                display: inline-block;
+                padding: 0.1rem 0.5rem;
+                border-radius: 999px;
+                font-size: 0.68rem;
+                font-weight: 700;
+                letter-spacing: 0.03em;
+            }
+
+            .badge.aaa { background: rgba(126,212,163,0.18); color: var(--pass-aaa); }
+            .badge.aa  { background: rgba(255,204,102,0.18); color: var(--pass-aa); }
+            .badge.fail{ background: rgba(255,110,110,0.18); color: var(--fail); }
+
+            .row-role {
+                font-size: 0.68rem;
+                color: var(--v-fg-muted);
+            }
+
+            footer {
+                margin-top: 3rem;
+                color: var(--aj-fg-muted);
+                font-size: 0.78rem;
+                border-top: 1px solid var(--aj-border);
+                padding-top: 1rem;
+            }
+
+            code {
+                background: var(--aj-bg-soft);
+                padding: 0.1rem 0.35rem;
+                border-radius: 4px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>astral journey — AAA contrast audit</h1>
+            <p class="tagline">
+                Every foreground / accent color checked against every surface, for both
+                variants. WCAG 2.1 thresholds: <b>AAA</b> normal text ≥ 7:1, large text /
+                UI ≥ 4.5:1 · <b>AA</b> normal text ≥ 4.5:1, large text / UI ≥ 3:1.
+                · <a href="./index.html" style="color:var(--aj-fg-alt)">← palette preview</a>
+            </p>
+            <div class="legend">
+                <span><span class="dot" style="background:var(--pass-aaa)"></span><b>AAA</b> — clears 7:1 (or 4.5:1 large)</span>
+                <span><span class="dot" style="background:var(--pass-aa)"></span><b>AA only</b> — clears 4.5:1 but not 7:1</span>
+                <span><span class="dot" style="background:var(--fail)"></span><b>Fail</b> — below AA</span>
+            </div>
+            <div class="summary" id="summary"></div>
+        </header>
+
+        <section class="variant" id="v-blackhole"></section>
+        <section class="variant" id="v-supernova"></section>
+
+        <footer>
+            Generated from <code>palette.json</code>. Ratios use the WCAG relative-luminance
+            formula on sRGB hex values; percentages/alpha (e.g. selection backgrounds) are
+            evaluated at full opacity against the listed surface. This page is a diagnostic
+            starting point for retuning the palette to AAA, not a final judgement of it.
+        </footer>
+
+        <script>
+            // ---- WCAG contrast math ----
+            function hexToRgb(hex) {
+                hex = hex.replace("#", "");
+                if (hex.length === 3) hex = hex.split("").map((c) => c + c).join("");
+                // ignore any trailing alpha (8-digit hex) for contrast purposes
+                hex = hex.slice(0, 6);
+                const n = parseInt(hex, 16);
+                return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+            }
+
+            function channelLum(c) {
+                const s = c / 255;
+                return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+            }
+
+            function relLuminance(hex) {
+                const { r, g, b } = hexToRgb(hex);
+                return 0.2126 * channelLum(r) + 0.7152 * channelLum(g) + 0.0722 * channelLum(b);
+            }
+
+            function contrast(hexA, hexB) {
+                const l1 = relLuminance(hexA);
+                const l2 = relLuminance(hexB);
+                const [lighter, darker] = l1 > l2 ? [l1, l2] : [l2, l1];
+                return (lighter + 0.05) / (darker + 0.05);
+            }
+
+            function grade(ratio, large) {
+                const aaaMin = large ? 4.5 : 7;
+                const aaMin = large ? 3 : 4.5;
+                if (ratio >= aaaMin) return "aaa";
+                if (ratio >= aaMin) return "aa";
+                return "fail";
+            }
+
+            function badge(ratio, large) {
+                const g = grade(ratio, large);
+                const label = g === "fail" ? "FAIL" : g.toUpperCase();
+                return `<span class="badge ${g}">${label}</span>`;
+            }
+
+            // ---- palette data (mirrors palette.json) ----
+            const PALETTE = {
+                "astral-blackhole": {
+                    type: "dark",
+                    neutrals: {
+                        bg: "#0d0f1e", bg_soft: "#14172a", bg_hi: "#1c2038",
+                        border: "#2a2f4d", fg: "#ebe8d2", fg_alt: "#fdfbe4", fg_muted: "#8b90bd",
+                    },
+                    accents: {
+                        yellow: "#ffff99", amber: "#ffcc66", orange: "#ff9933", peach: "#ffcc99",
+                        coral: "#ff6e6e", lilac: "#cc99cc", violet: "#b78ae0", plum: "#a172a1",
+                        haze: "#99ccff", azure: "#6a97ea", teal: "#38a8d0", aurora: "#7ed4a3",
+                    },
+                },
+                "astral-supernova": {
+                    type: "light",
+                    neutrals: {
+                        bg: "#fdf9ec", bg_soft: "#f6f0dc", bg_hi: "#efe8cf",
+                        border: "#e2d8ba", fg: "#292140", fg_alt: "#1c1730", fg_muted: "#5d5c78",
+                    },
+                    accents: {
+                        yellow: "#8f6500", amber: "#97610c", orange: "#af5208", peach: "#a05b31",
+                        coral: "#cf293a", lilac: "#9e4da3", violet: "#7b4fc0", plum: "#664466",
+                        haze: "#2d6ac8", azure: "#2f5fc7", teal: "#006699", aurora: "#1c7b52",
+                    },
+                },
+            };
+
+            const SURFACES = [
+                ["bg", "bg"],
+                ["bg_soft", "bg-soft"],
+                ["bg_hi", "bg-hi"],
+            ];
+
+            let totals = { aaa: 0, aa: 0, fail: 0 };
+
+            function buildVariant(id, name) {
+                const data = PALETTE[id];
+                const n = data.neutrals;
+                const el = document.getElementById(id === "astral-blackhole" ? "v-blackhole" : "v-supernova");
+
+                el.style.setProperty("--v-bg", n.bg);
+                el.style.setProperty("--v-bg-soft", n.bg_soft);
+                el.style.setProperty("--v-bg-hi", n.bg_hi);
+                el.style.setProperty("--v-border", n.border);
+                el.style.setProperty("--v-fg", n.fg);
+                el.style.setProperty("--v-fg-alt", n.fg_alt);
+                el.style.setProperty("--v-fg-muted", n.fg_muted);
+
+                const rows = [
+                    { key: "fg", label: "fg", hex: n.fg, role: "Primary text", large: false },
+                    { key: "fg_alt", label: "fg-alt", hex: n.fg_alt, role: "Emphasized text", large: false },
+                    { key: "fg_muted", label: "fg-muted", hex: n.fg_muted, role: "Secondary / comments", large: false },
+                    ...Object.entries(data.accents).map(([k, hex]) => ({
+                        key: k, label: k, hex, role: "Accent (as text / icon)", large: false,
+                    })),
+                ];
+
+                let html = `
+                    <h2>${name}</h2>
+                    <p class="sub">type: ${data.type} · base bg <code>${n.bg}</code></p>
+                    <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Color</th>
+                                <th>Role</th>
+                                ${SURFACES.map(([, label]) => `<th>vs ${label}</th>`).join("")}
+                                <th>Sample</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                `;
+
+                for (const row of rows) {
+                    const cells = SURFACES.map(([surfKey]) => {
+                        const ratio = contrast(row.hex, n[surfKey]);
+                        return `<td>
+                            <span class="ratio">${ratio.toFixed(2)}</span>
+                            ${badge(ratio, row.large)}
+                        </td>`;
+                        }).join("");
+
+                    const g = grade(contrast(row.hex, n.bg), row.large);
+                    totals[g]++;
+
+                    html += `
+                        <tr>
+                            <td>
+                                <div class="swatch-cell">
+                                    <span class="swatch" style="background:${row.hex}"></span>
+                                    <span>${row.label}</span>
+                                </div>
+                                <div class="hex">${row.hex}</div>
+                            </td>
+                            <td class="row-role">${row.role}</td>
+                            ${cells}
+                            <td><span class="sample" style="background:${n.bg};color:${row.hex}">Aa on bg</span></td>
+                        </tr>
+                    `;
+                }
+
+                html += `</tbody></table></div>`;
+                el.innerHTML = html;
+            }
+
+            buildVariant("astral-blackhole", "astral-blackhole (dark)");
+            buildVariant("astral-supernova", "astral-supernova (light)");
+
+            document.getElementById("summary").innerHTML = `
+                <div class="stat"><div class="n" style="color:var(--pass-aaa)">${totals.aaa}</div><div class="l">AAA vs bg</div></div>
+                <div class="stat"><div class="n" style="color:var(--pass-aa)">${totals.aa}</div><div class="l">AA only vs bg</div></div>
+                <div class="stat"><div class="n" style="color:var(--fail)">${totals.fail}</div><div class="l">Fail vs bg</div></div>
+            `;
+        </script>
+    </body>
+</html>

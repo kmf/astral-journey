@@ -9,6 +9,7 @@ Two variants — `astral-blackhole` (dark) and `astral-supernova` (light) — wi
 matching configs for every tool in your stack.
 
 **[kmf.github.io/astral-journey](https://kmf.github.io/astral-journey/)** — live palette preview with blackhole/supernova toggle.
+**[AAA contrast audit](https://kmf.github.io/astral-journey/aaa.html)** — WCAG contrast matrix for every token vs every surface.
 
 ## Palette
 
