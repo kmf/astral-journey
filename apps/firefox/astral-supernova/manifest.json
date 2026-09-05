@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "astral-supernova",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "warm star-glow falling into deep space — light. https://github.com/kmf/astral-journey",
   "author": "kmf",
   "browser_specific_settings": {

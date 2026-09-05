@@ -2,7 +2,7 @@
   "name": "astral-journey",
   "displayName": "Astral Journey",
   "description": "Warm star-glow falling into deep space \u2014 dark and light modes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "obsidian",
   "license": "MIT",
   "engines": {
