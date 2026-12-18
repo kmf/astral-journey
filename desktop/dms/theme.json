@@ -33,12 +33,12 @@
         "id": "blackhole",
         "name": "Blackhole",
         "dark": {
-          "surface": "#14172a",
+          "surface": "#0d0f1e",
           "surfaceVariant": "#1c2038",
           "background": "#0d0f1e",
           "surfaceContainerLowest": "#0a0b16",
           "surfaceContainerLow": "#101324",
-          "surfaceContainer": "#14172a",
+          "surfaceContainer": "#1c2038",
           "surfaceContainerHigh": "#1c2038",
           "surfaceContainerHighest": "#2a2f4d"
         }
